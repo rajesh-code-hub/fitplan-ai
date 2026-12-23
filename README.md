@@ -4,6 +4,10 @@ An iOS workout planner that runs on Apple's on-device model. Describe the workou
 
 Built with SwiftUI, SwiftData, Foundation Models and Swift Charts. No third-party dependencies, no server and no API key.
 
+| Dashboard | Saved plans | AI plan | Live session | Logs |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/dashboard.png" width="160" alt="Dashboard screen"> | <img src="docs/screenshots/workouts.png" width="160" alt="Saved plans screen"> | <img src="docs/screenshots/plan.png" width="160" alt="AI plan screen"> | <img src="docs/screenshots/session.png" width="160" alt="Live session screen"> | <img src="docs/screenshots/logs.png" width="160" alt="Logs screen"> |
+
 ## Features
 
 - **AI Coach:** turns a prompt such as "20 min at home, no equipment, sore legs" into a full plan, on the device.
